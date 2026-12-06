@@ -19,5 +19,12 @@
     "concepto": "Pago Mercantil de Construccion Toques casa La posta",
     "monto": 7610,
     "cat": "Materiales"
+  },
+  {
+    "id": 4,
+    "fecha": "2026-12-05",
+    "concepto": "Vino tokes por su nomina a villa norte",
+    "monto": 8100,
+    "cat": "Mano de obra"
   }
 ]
