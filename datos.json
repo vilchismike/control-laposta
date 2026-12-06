@@ -12,5 +12,12 @@
     "concepto": "Tokes viene por dinero para gasolina",
     "monto": 200,
     "cat": "Materiales"
+  },
+  {
+    "id": 3,
+    "fecha": "2026-12-04",
+    "concepto": "Pago Mercantil de Construccion Toques casa La posta",
+    "monto": 7610,
+    "cat": "Materiales"
   }
 ]
