@@ -5,5 +5,12 @@
     "concepto": "Viene tokes por moneda a mi casa arena grava piedra",
     "monto": 6500,
     "cat": "Materiales"
+  },
+  {
+    "id": 2,
+    "fecha": "2026-12-04",
+    "concepto": "Tokes viene por dinero para gasolina",
+    "monto": 200,
+    "cat": "Materiales"
   }
 ]
