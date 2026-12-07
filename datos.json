@@ -26,5 +26,12 @@
     "concepto": "Vino tokes por su nomina a villa norte",
     "monto": 8100,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 5,
+    "fecha": "2026-12-07",
+    "concepto": "Para viaje de material escombro",
+    "monto": 1300,
+    "cat": "Materiales"
   }
 ]
