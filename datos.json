@@ -40,5 +40,12 @@
     "concepto": "Rafa Le deja a Toques en Carriles para viaje de escombro la posta",
     "monto": 2000,
     "cat": "Materiales"
+  },
+  {
+    "id": 7,
+    "fecha": "2026-12-10",
+    "concepto": "Viene tokes a mi casa por moneda",
+    "monto": 50000,
+    "cat": "Materiales"
   }
 ]
