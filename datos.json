@@ -33,5 +33,12 @@
     "concepto": "Para viaje de material escombro",
     "monto": 1300,
     "cat": "Materiales"
+  },
+  {
+    "id": 6,
+    "fecha": "2026-12-08",
+    "concepto": "Rafa Le deja a Toques en Carriles para viaje de escombro la posta",
+    "monto": 2000,
+    "cat": "Materiales"
   }
 ]
